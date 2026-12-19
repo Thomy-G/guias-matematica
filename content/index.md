@@ -1,4 +1,5 @@
 ---
+title: "Guías de Matemática para Olim (Español–עברית)"
 type: project_moc
 status: "🟢 En Progreso"
 priority: 5
