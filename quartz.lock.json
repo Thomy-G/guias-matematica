@@ -4,8 +4,8 @@
     "quartz-lotus-plugin": {
       "source": "github:TzadikimBIU/quartz-lotus-plugin",
       "resolved": "https://github.com/TzadikimBIU/quartz-lotus-plugin.git",
-      "commit": "f3496678b19a35f44dde40c62508e3a9688050e6",
-      "installedAt": "2026-12-19T18:57:13.832Z"
+      "commit": "acce2dc54f341f6cb59e917eb87fc02eb18845fc",
+      "installedAt": "2026-12-19T19:06:24.819Z"
     }
   }
 }
