@@ -1,4 +1,5 @@
 ---
+description: "Glosario maestro bilingüe de terminología matemática Español–Hebreo con pronunciación fonética para estudiantes olim."
 type: resource
 tags: ["math", "vocabulary", "spanish", "hebrew", "glossary"]
 ---
