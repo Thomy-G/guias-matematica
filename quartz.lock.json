@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "quartz-lotus-plugin": {
+      "source": "github:TzadikimBIU/quartz-lotus-plugin",
+      "resolved": "https://github.com/TzadikimBIU/quartz-lotus-plugin.git",
+      "commit": "58c4e5edd36c401f8b845ead1f94b3e55cee27fb",
+      "installedAt": "2026-12-19T18:34:12.521Z"
+    }
+  }
+}
